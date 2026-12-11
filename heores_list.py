@@ -2,7 +2,7 @@ heroes_list = [
     'abaddon', 'alchemist', 'ancient apparition', 'anti-mage', 'arc warden',
     'axe', 
 
-    'bane', 'batrider', 'beastmaster', 'bloodseeker', 'bounty hunter',
+    'bane', 'batrider', 'bex-bogg', 'beastmaster', 'bloodseeker', 'bounty hunter',
     'brewmaster', 'bristleback', 'broodmother',
 
     'centaur warrunner', 'chaos knight', 'chen', 'clinkz', 'clockwerk',
@@ -61,7 +61,7 @@ heroes_list = [
 ]
 
 heroes_dict = {'亚巴顿': 'abaddon', '炼金': 'alchemist', '冰魂': 'ancient apparition', '敌法': 'anti-mage', 
-               '电狗': 'arc warden', '斧王': 'axe', '班尼': 'bane', '蝙蝠': 'batrider', '兽王': 'beastmaster', 
+               '电狗': 'arc warden', '斧王': 'axe', '班尼': 'bane', '蝙蝠': 'batrider', '兽王': 'beastmaster', '小贝': 'bex-bogg',
                '血魔': 'bloodseeker', '赏金': 'bounty hunter', '酒仙': 'brewmaster', '钢背': 'bristleback', 
                '蜘蛛': 'broodmother', '人马': 'centaur warrunner', '混沌': 'chaos knight', '陈': 'chen', '克林克兹': 'clinkz', 
                '发条': 'clockwerk', '冰女': 'crystal maiden', '黑贤': 'dark seer', '仙女': 'dark willow', '大锤': 'dawnbreaker', 
